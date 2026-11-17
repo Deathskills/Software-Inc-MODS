@@ -19,7 +19,7 @@ namespace ComputerManufacturing
 {
     public static class Info
     {
-        public const string Version = "0.1.1";
+        public const string Version = "0.1.2";
         public const string Tag = "[Computer Manufacturing] ";
     }
 

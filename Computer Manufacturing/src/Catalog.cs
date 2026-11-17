@@ -1,4 +1,4 @@
-// Computer Manufacturing - the four hardware add-ons, their components and prices.
+﻿// Computer Manufacturing - the four hardware add-ons, their components and prices.
 // Numbers come from docs/reference/computer-manufacturing-design.md.
 using System.Collections.Generic;
 using System.Text;
@@ -146,6 +146,7 @@ namespace ComputerManufacturing
             sb.Append("AddOn\n{\n");
             Line(sb, 1, "Name", def.Name);
             Line(sb, 1, "Description", def.Description);
+            Line(sb, 1, "NameGenerator", "Console");   // required by the game loader; the player can type any name
             Line(sb, 1, "IdealPrice", Num(def.SellingPrice));
             Line(sb, 1, "OptimalDevTime", "3");
             Line(sb, 1, "Retention", "60");
@@ -175,7 +176,7 @@ namespace ComputerManufacturing
             Line(sb, 2, "DevTime", "2");
             Line(sb, 2, "CodeArt", "1");
             sb.Append("\t\tSubmarkets [ \"1\"; \"1\"; \"1\" ]\n\t}\n");
-            if (extras.Count > 0)
+            // The game loader requires a Features list, even an empty one.
             {
                 sb.Append("\tFeatures\n\t[\n");
                 foreach (ExtraFeature e in extras)

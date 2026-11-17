@@ -1,4 +1,4 @@
-﻿# Computer Manufacturing (prototype 0.1.1)
+﻿# Computer Manufacturing (prototype 0.1.2)
 
 Design and manufacture the vanilla computers and servers as hardware sold with a Computer operating system.
 

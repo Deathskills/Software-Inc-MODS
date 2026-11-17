@@ -4,10 +4,13 @@ New mod, started 16 Nov 2026. Design: [../reference/computer-manufacturing-desig
 
 ## Status
 
-**Prototype 0.1.1 (build step 1 of 5). Built, security check passed.**
+**Prototype 0.1.2 (build step 1 of 5). Built, security check passed.**
 
 - Source in `Computer Manufacturing/src/` (`Catalog.cs` data, `Mod.cs` setup, `Launcher.cs` bottom-bar button, `Patches.cs` Harmony). No DLL in the repo.
-- Installed on the 4090 on 16 Nov 2026 (`1ecede22…c52c`). 0.1.0 is in `ModBackups\Computer Manufacturing pre-0.1.1\`. Not on the laptop.
+- Installed on the 4090 on 16 Nov 2026 (`a78f93df…fda7`). Earlier builds are in `ModBackups\Computer Manufacturing pre-0.1.1\` and `pre-0.1.2\`. Not on the laptop.
+- A new DLL mod is off until it is ticked in the game options; the first tests ran with the mod off.
+- 0.1.1 in game (Marc, 16 Nov): mod active, bottom-bar button works, but the add-ons were not added: the game loader requires a `NameGenerator` node (and a `Features` list, found offline). 0.1.2 adds both.
+- Offline test (scratch script, not in the repo): builds an empty `SoftwareType` in PowerShell and runs the real `SoftwareAddOn` and `Manufacturing` constructors on the generated TyD. All four pass in 0.1.2.
 - 0.1.0 in game (Marc, 16 Nov): the mod loads, but the vanilla add-on button is not offered on an OS the player does not own. 0.1.1 adds the bottom-bar button for that. 0.1.1 is not yet run in game.
 
 ## How it works
