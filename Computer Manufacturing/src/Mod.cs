@@ -19,7 +19,7 @@ namespace ComputerManufacturing
 {
     public static class Info
     {
-        public const string Version = "0.1.0";
+        public const string Version = "0.1.1";
         public const string Tag = "[Computer Manufacturing] ";
     }
 
@@ -82,7 +82,8 @@ namespace ComputerManufacturing
         {
             if (!_active || !Patched) return;
             GameSettings gs = GameSettings.Instance;
-            if (gs == null) { _seenGame = null; return; }
+            if (gs == null) { _seenGame = null; Launcher.Forget(); return; }
+            Launcher.EnsureButton();
             if (_seenGame == gs) return;
             MarketSimulation sim = MarketSimulation.Active;
             if (sim == null || sim.SoftwareTypes == null || TimeOfDay.Instance == null) return;

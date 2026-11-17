@@ -4,10 +4,11 @@ New mod, started 16 Nov 2026. Design: [../reference/computer-manufacturing-desig
 
 ## Status
 
-**Prototype 0.1.0 (build step 1 of 5). Built, security check passed, not yet run in game.**
+**Prototype 0.1.1 (build step 1 of 5). Built, security check passed.**
 
-- Source in `Computer Manufacturing/src/` (`Catalog.cs` data, `Mod.cs` setup, `Patches.cs` Harmony). No DLL in the repo.
-- Not installed on either PC.
+- Source in `Computer Manufacturing/src/` (`Catalog.cs` data, `Mod.cs` setup, `Launcher.cs` bottom-bar button, `Patches.cs` Harmony). No DLL in the repo.
+- Installed on the 4090 on 16 Nov 2026 (`1ecede22…c52c`). 0.1.0 is in `ModBackups\Computer Manufacturing pre-0.1.1\`. Not on the laptop.
+- 0.1.0 in game (Marc, 16 Nov): the mod loads, but the vanilla add-on button is not offered on an OS the player does not own. 0.1.1 adds the bottom-bar button for that. 0.1.1 is not yet run in game.
 
 ## How it works
 

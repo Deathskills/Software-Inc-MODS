@@ -1,4 +1,4 @@
-# Computer Manufacturing (prototype 0.1.0)
+﻿# Computer Manufacturing (prototype 0.1.1)
 
 Design and manufacture the vanilla computers and servers as hardware sold with a Computer operating system.
 
@@ -9,7 +9,8 @@ Design and manufacture the vanilla computers and servers as hardware sold with a
 ## What this version does
 
 - Adds four hardware add-ons to Computer operating systems: **Computer**, **Tower server**, **Server rack**, **Big server rack**.
-- You design them with the vanilla add-on button on an operating system (your own or another company's) and build them on the vanilla assembly lines.
+- You design them from the **Computer Manufacturing** button in the bottom bar: pick a Computer operating system (your own or another company's), then the hardware. It opens the vanilla add-on design window. The vanilla add-on button also works on your own operating systems.
+- They are built on the vanilla assembly lines.
 - A computer's minimum build costs $600 per unit in components. Extra components are required when the operating system has 3D rendering, Network, Wireless, Surround sound, Speech recognition or RGB Lighting.
 - Server components cost $1,600 (Tower), $3,200 (Rack) and $10,000 (Big Rack) per unit.
 - AI companies cannot develop these add-ons.
